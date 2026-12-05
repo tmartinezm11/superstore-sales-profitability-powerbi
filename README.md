@@ -13,6 +13,10 @@
 
 > 📄 **[Ver Informe Completo de 3 Páginas en PDF](assets/01_resume_ejecutivo_rentabilidad_descuentos_geografia_logistica.pdf)**
 
+https://github.com/user-attachments/assets/742e9631-fb17-4e8f-876b-1ad408ddf5dc
+
+
+
 ---
 
 ## 🎯 Contexto y Problema de Negocio
