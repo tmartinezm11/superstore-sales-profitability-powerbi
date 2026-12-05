@@ -102,6 +102,9 @@ superstore-sales-profitability-powerbi/
 │   └── medidas_dax.md
 ├── video_1.mp4
 └── README.md
+```
+
+---
 
 ## 👤 Autor
 
