@@ -11,7 +11,6 @@
 
 ## 🎥 Demo Interactiva del Dashboard
 
-> 💡 *Nota al subir a GitHub: Arrastra aquí directamente el archivo `video_1.mp4` en el editor web de GitHub para que se renderice el reproductor interactivo, o explora el informe completo en PDF:*  
 > 📄 **[Ver Informe Completo de 3 Páginas en PDF](assets/01_resume_ejecutivo_rentabilidad_descuentos_geografia_logistica.pdf)**
 
 ---
